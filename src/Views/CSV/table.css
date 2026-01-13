@@ -1,0 +1,12 @@
+table tr,table th,table td{
+    border:1px solid;
+}
+
+table th
+{
+    width: 100px;
+}
+
+tbody{
+    text-align: center;
+}

@@ -1,0 +1,254 @@
+body {
+  font-size: 16px;
+  font-family: 微軟正黑體, 微軟雅黑, 新細明體, "Glyphicons Halflings", Verdana, Calibri, "Palatino Linotype", Verdana, Arial;
+  color: rgb(0, 0, 0);
+  text-shadow: rgb(112, 112, 112) 0.1px 0.1px 0.1px;
+}
+
+.web-btn {
+  display: inline-block;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #212529;
+  text-align: center;
+  text-decoration: none;
+  vertical-align: middle;
+  cursor: pointer;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+  background-color: transparent;
+  border: 1px solid transparent;
+  padding: 0.375rem 0.75rem;
+  font-size: 1rem;
+  border-radius: 0.25rem;
+  transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.btn-main {
+  background: #1f6650;
+  color: #FFF;
+  box-shadow: 2px 2px 3px -2px rgba(51, 51, 102, 0.3);
+  border: 1px solid #1f6650;
+  width: 100%;
+  margin: 2px 0 2px 0;
+}
+
+.btn-main:hover {
+  background: #26715a;
+  color: #FFF;
+}
+
+.btn-main:focus {
+  color: #FFF;
+}
+
+.btn-section {
+  padding-left: 2px;
+  padding-right: 2px;
+  position: relative;
+}
+
+.web-btn>span {
+  margin-left: 3px;
+}
+
+
+.btn-function {
+  background: #effcef;
+  color: #1f6650;
+  box-shadow: 2px 2px 3px -2px rgba(51, 51, 102, 0.3);
+  border: 1px solid #1f6650;
+  width: 100%;
+  margin: 2px 0 2px 0;
+}
+
+.btn-function>span {
+  margin-left: 3px;
+}
+
+.btn-function:hover {
+  background: #1f6650;
+  color: #fff;
+}
+
+.btn-function:focus {
+  background: #1f6650;
+  color: #fff;
+  /*color: #FFF;*/
+}
+
+.loader-container {
+  width: 100%;
+  height: 100vh;
+  position: fixed;
+  background: #1b1b1b8f url("../img/loader.gif") center no-repeat;
+  z-index: 10;
+}
+
+
+
+
+.btn-main.disabled,
+.btn-main[disabled],
+fieldset[disabled] .btn-main,
+.btn-main.disabled:hover,
+.btn-main[disabled]:hover,
+fieldset[disabled] .btn-main:hover,
+.btn-main.disabled:focus,
+.btn-main[disabled]:focus,
+fieldset[disabled] .btn-main:focus,
+.btn-main.disabled:active,
+.btn-main[disabled]:active,
+fieldset[disabled] .btn-main:active,
+.btn-main.disabled.active,
+.btn-main[disabled].active,
+fieldset[disabled] .btn-main.active {
+  background: #1f6650;
+  color: #FFF;
+  opacity: 0.4;
+}
+
+
+
+.web-container,
+.web-container-fluid,
+.web-container-xxl,
+.web-container-xl,
+.web-container-lg,
+.web-container-md,
+.web-container-sm {
+  width: 100%;
+  padding-right: var(--bs-gutter-x, 0.75rem);
+  padding-left: var(--bs-gutter-x, 0.75rem);
+  margin-right: auto;
+  margin-left: auto;
+}
+
+@media (min-width: 576px) {
+
+  .web-container-sm,
+  .web-container {
+    max-width: 540px;
+  }
+}
+
+@media (min-width: 768px) {
+
+  .web-container-md,
+  .web-container-sm,
+  .web-container {
+    max-width: 720px;
+  }
+}
+
+@media (min-width: 992px) {
+
+  .web-container-lg,
+  .web-container-md,
+  .web-container-sm,
+  .web-container {
+    max-width: 960px;
+  }
+}
+
+@media (min-width: 1200px) {
+
+  .web-container-xl,
+  .web-container-lg,
+  .web-container-md,
+  .web-container-sm,
+  .web-container {
+    max-width: 1140px;
+  }
+}
+
+@media (min-width: 1400px) {
+
+  .web-container-xxl,
+  .web-container-xl,
+  .web-container-lg,
+  .web-container-md,
+  .web-container-sm,
+  .web-container {
+    max-width: 1520px;
+  }
+}
+
+
+.form-group {
+  margin-bottom: 4px;
+}
+
+div.control-title {
+  line-height: 36px;
+}
+
+
+.form-horizontal .control-label,
+.form-horizontal .radio,
+.form-horizontal .checkbox,
+.form-horizontal .radio-inline,
+.form-horizontal .checkbox-inline,
+.form-horizontal .between-label {
+  padding-top: 0px;
+  line-height: 36px;
+}
+
+@media (min-width: 768px) {
+  div.control-title {
+    text-align: right;
+  }
+}
+
+@media (max-width: 767px) {
+
+  .form-horizontal .control-label,
+  .form-horizontal .radio,
+  .form-horizontal .checkbox,
+  .form-horizontal .radio-inline,
+  .form-horizontal .checkbox-inline,
+  .form-horizontal .between-label {
+    margin-bottom: 0px;
+  }
+}
+
+.required-label {
+  color: #dd1144;
+}
+
+.control-label {
+  font-weight: bold;
+  padding-right: 5px;
+}
+
+@media (min-width: 768px) {
+  .control-label {
+    text-align: right;
+  }
+}
+
+
+.form-horizontal .control-label,
+.form-horizontal .radio,
+.form-horizontal .checkbox,
+.form-horizontal .radio-inline,
+.form-horizontal .checkbox-inline,
+.form-horizontal .between-label {
+  padding-top: 0px;
+  font-size: 18px;
+  line-height: 36px;
+}
+
+
+.swal2-styled {
+  font-size: 1.2em !important;
+}
+
+.swal2-actions {
+  margin: 2em auto 0 !important;
+}
+
+.swal2-container {
+  z-index: 10000;
+}
