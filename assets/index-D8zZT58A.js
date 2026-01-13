@@ -1,0 +1,9 @@
+/*
+object-assign
+(c) Sindre Sorhus
+@license MIT
+*/var i=Object.getOwnPropertySymbols,v=Object.prototype.hasOwnProperty,l=Object.prototype.propertyIsEnumerable;function g(e){if(e==null)throw new TypeError("Object.assign cannot be called with null or undefined");return Object(e)}function b(){try{if(!Object.assign)return!1;var e=new String("abc");if(e[5]="de",Object.getOwnPropertyNames(e)[0]==="5")return!1;for(var n={},r=0;r<10;r++)n["_"+String.fromCharCode(r)]=r;var a=Object.getOwnPropertyNames(n).map(function(o){return n[o]});if(a.join("")!=="0123456789")return!1;var t={};return"abcdefghijklmnopqrst".split("").forEach(function(o){t[o]=o}),Object.keys(Object.assign({},t)).join("")==="abcdefghijklmnopqrst"}catch{return!1}}b();var c={exports:{}};/*!
+ * vary
+ * Copyright(c) 2014-2017 Douglas Christopher Wilson
+ * MIT Licensed
+ */c.exports=O;c.exports.append=p;var y=/^[!#$%&'*+\-.^_`|~0-9A-Za-z]+$/;function p(e,n){if(typeof e!="string")throw new TypeError("header argument is required");if(!n)throw new TypeError("field argument is required");for(var r=Array.isArray(n)?n:u(String(n)),a=0;a<r.length;a++)if(!y.test(r[a]))throw new TypeError("field argument contains an invalid header name");if(e==="*")return e;var t=e,o=u(e.toLowerCase());if(r.indexOf("*")!==-1||o.indexOf("*")!==-1)return"*";for(var s=0;s<r.length;s++){var f=r[s].toLowerCase();o.indexOf(f)===-1&&(o.push(f),t=t?t+", "+r[s]:r[s])}return t}function u(e){for(var n=0,r=[],a=0,t=0,o=e.length;t<o;t++)switch(e.charCodeAt(t)){case 32:a===n&&(a=n=t+1);break;case 44:r.push(e.substring(a,n)),a=n=t+1;break;default:n=t+1;break}return r.push(e.substring(a,n)),r}function O(e,n){if(!e||!e.getHeader||!e.setHeader)throw new TypeError("res argument is required");var r=e.getHeader("Vary")||"",a=Array.isArray(r)?r.join(", "):String(r);(r=p(a,n))&&e.setHeader("Vary",r)}

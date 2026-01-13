@@ -1,0 +1,1 @@
+import{a as t}from"./index-FTyeBUOm.js";import"./index-D8zZT58A.js";function l(o,a){const e=document.createElement("a");e.target="_blank",e.download=o+".pdf",t.defaults.headers.post["Content-Type"]="application/x-www-form-urlencoded",t.get(a,{responseType:"blob"}).then(n=>{e.href=URL.createObjectURL(new Blob([n.data],{type:"application/pdf"})),e.click()})}export{l as default};

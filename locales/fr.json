@@ -1,0 +1,5 @@
+{
+    "name": "Nom",
+    "languageName": "Nom de la langue",
+    "ex": "{i18nProps.t(''name'')}"
+ }

@@ -1,0 +1,1 @@
+import{f as t}from"./index-xJp9Kd2E.js";const n=(r=5)=>{let o=[];for(let e=0;e<r;e++)o.push({name:e+1,country:t.location.country(),company:t.company.name(),representative:t.person.middleName(),id:e});return o};export{n as default};
